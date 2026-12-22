@@ -1,0 +1,657 @@
+[
+ {
+  "q": "Combien d'absences injustifiées sont tolérées dans une matière ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Comment justifier une absence ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Que se passe-t-il si j'arrive avec plus de 15 minutes de retard en TD ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Selon le règlement, quelle est la pondération entre contrôle continu et examen final ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Quelle moyenne faut-il pour valider une matière ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Comment fonctionne la compensation entre matières d'une unité d'enseignement ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Quand a lieu la session de rattrapage ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Combien de crédits ECTS faut-il valider pour passer en année supérieure ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Combien de fois peut-on redoubler ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Que risque-t-on en cas de plagiat dans un projet ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Peut-on utiliser une IA générative pour un projet ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    5
+   ],
+   [
+    "syllabus_INF301_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Dans quel délai demander la révision d'une copie ?",
+  "expected": [
+   [
+    "reglement_2025-2026.pdf",
+    5
+   ]
+  ]
+ },
+ {
+  "q": "Quand ont lieu les inscriptions administratives ?",
+  "expected": [
+   [
+    "guide_etudiant_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Combien de temps faut-il pour obtenir un certificat de scolarité ?",
+  "expected": [
+   [
+    "guide_etudiant_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Quels sont les horaires du secrétariat ?",
+  "expected": [
+   [
+    "guide_etudiant_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Quelle est la durée minimale du stage d'été ?",
+  "expected": [
+   [
+    "guide_etudiant_2025-2026.pdf",
+    3
+   ],
+   [
+    "reglement_stages_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Combien de temps dure le PFE ?",
+  "expected": [
+   [
+    "guide_etudiant_2025-2026.pdf",
+    3
+   ],
+   [
+    "reglement_stages_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Avant quelle date faut-il candidater à Erasmus+ ?",
+  "expected": [
+   [
+    "guide_etudiant_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Combien de livres puis-je emprunter à la bibliothèque ?",
+  "expected": [
+   [
+    "guide_etudiant_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Quels sont les prérequis de INF301 ?",
+  "expected": [
+   [
+    "syllabus_INF301_2025-2026.pdf",
+    2
+   ],
+   [
+    "catalogue_cours_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Combien de crédits ECTS vaut INF301 ?",
+  "expected": [
+   [
+    "syllabus_INF301_2025-2026.pdf",
+    1
+   ],
+   [
+    "catalogue_cours_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Quand est l'examen final de INF301 ?",
+  "expected": [
+   [
+    "syllabus_INF301_2025-2026.pdf",
+    3
+   ],
+   [
+    "calendrier_examens_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Quelle pénalité pour un TP rendu en retard en INF301 ?",
+  "expected": [
+   [
+    "syllabus_INF301_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Qui enseigne MAT201 ?",
+  "expected": [
+   [
+    "syllabus_MAT201_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Quels documents sont autorisés à l'examen de MAT201 ?",
+  "expected": [
+   [
+    "syllabus_MAT201_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Quel cours faut-il avoir validé avant MAT201 ?",
+  "expected": [
+   [
+    "syllabus_MAT201_2025-2026.pdf",
+    2
+   ],
+   [
+    "catalogue_cours_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Quels étaient les prérequis de INF301 ?",
+  "year": "2024-2025",
+  "expected": [
+   [
+    "syllabus_INF301_2024-2025.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Quelle était la pénalité de retard pour les TP de INF301 ?",
+  "year": "2024-2025",
+  "expected": [
+   [
+    "syllabus_INF301_2024-2025.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Dans quelle salle a lieu l'examen de INF102 ?",
+  "expected": [
+   [
+    "calendrier_examens_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "À quelle date est l'examen de MAT101 ?",
+  "expected": [
+   [
+    "calendrier_examens_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Quand est le rattrapage de INF201 ?",
+  "expected": [
+   [
+    "calendrier_examens_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Combien de temps avant l'épreuve faut-il arriver à un examen ?",
+  "expected": [
+   [
+    "calendrier_examens_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Peut-on entrer en salle d'examen avec 40 minutes de retard ?",
+  "expected": [
+   [
+    "calendrier_examens_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Quel est le prérequis du cours INF201 ?",
+  "expected": [
+   [
+    "syllabus_INF201_2025-2026.pdf",
+    2
+   ],
+   [
+    "catalogue_cours_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Qui enseigne IA401 ?",
+  "expected": [
+   [
+    "syllabus_IA401_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Quand a lieu l'examen final de IA401 ?",
+  "expected": [
+   [
+    "syllabus_IA401_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "La calculatrice est-elle autorisée à l'examen de IA401 ?",
+  "expected": [
+   [
+    "syllabus_IA401_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Comment est évalué le cours IA401 ?",
+  "expected": [
+   [
+    "syllabus_IA401_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Peut-on utiliser ChatGPT dans le cours IA401 ?",
+  "expected": [
+   [
+    "syllabus_IA401_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Combien de crédits ECTS pour le cours IA410 ?",
+  "expected": [
+   [
+    "catalogue_cours_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Quel cours faut-il valider avant IA410 ?",
+  "expected": [
+   [
+    "catalogue_cours_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Quel est le prérequis du cours de Big Data INF410 ?",
+  "expected": [
+   [
+    "catalogue_cours_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Dans quel semestre est enseigné MAT101 ?",
+  "expected": [
+   [
+    "catalogue_cours_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Comment est calculée la note finale de INF201 ?",
+  "expected": [
+   [
+    "syllabus_INF201_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Les TP de INF201 se font-ils en binôme ?",
+  "expected": [
+   [
+    "syllabus_INF201_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Qui est l'enseignante de INF102 ?",
+  "expected": [
+   [
+    "syllabus_INF102_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Quelle est la pondération des devoirs surveillés en INF102 ?",
+  "expected": [
+   [
+    "syllabus_INF102_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Quel est le format de la soutenance de PFE ?",
+  "expected": [
+   [
+    "reglement_stages_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Comment est notée la soutenance du PFE ?",
+  "expected": [
+   [
+    "reglement_stages_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Que se passe-t-il si mon rapport de PFE est déposé en retard ?",
+  "expected": [
+   [
+    "reglement_stages_2025-2026.pdf",
+    4
+   ]
+  ]
+ },
+ {
+  "q": "Un stage est-il rémunéré ?",
+  "expected": [
+   [
+    "reglement_stages_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Combien de pages maximum pour le rapport de stage d'été ?",
+  "expected": [
+   [
+    "reglement_stages_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Combien de caractères doit contenir mon mot de passe ?",
+  "expected": [
+   [
+    "charte_numerique_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Comment me connecter au Wi-Fi ?",
+  "expected": [
+   [
+    "charte_numerique_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Quel est l'espace de stockage disponible pour chaque étudiant ?",
+  "expected": [
+   [
+    "charte_numerique_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Jusqu'à quelle heure les salles informatiques sont-elles ouvertes ?",
+  "expected": [
+   [
+    "charte_numerique_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Quel cours a lieu le lundi à 8h30 pour le groupe A ?",
+  "expected": [
+   [
+    "emploi_du_temps_S1_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Dans quelle salle a lieu le TP de INF301 du groupe B ?",
+  "expected": [
+   [
+    "emploi_du_temps_S1_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Comment changer de groupe de TD ?",
+  "expected": [
+   [
+    "procedures_administratives_2025-2026.pdf",
+    1
+   ]
+  ]
+ },
+ {
+  "q": "Que faire si j'ai perdu ma carte étudiante ?",
+  "expected": [
+   [
+    "procedures_administratives_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Quel formulaire utiliser pour contester une note ?",
+  "expected": [
+   [
+    "procedures_administratives_2025-2026.pdf",
+    2
+   ]
+  ]
+ },
+ {
+  "q": "Avant quelle date demander une suspension d'études ?",
+  "expected": [
+   [
+    "procedures_administratives_2025-2026.pdf",
+    3
+   ]
+  ]
+ },
+ {
+  "q": "Combien d'absences injustifiées étaient tolérées ?",
+  "expected": [
+   [
+    "reglement_2024-2025.pdf",
+    2
+   ]
+  ],
+  "year": "2024-2025"
+ },
+ {
+  "q": "Quand avait lieu la session de rattrapage ?",
+  "expected": [
+   [
+    "reglement_2024-2025.pdf",
+    4
+   ]
+  ],
+  "year": "2024-2025"
+ },
+ {
+  "q": "Combien de livres pouvait-on emprunter à la bibliothèque ?",
+  "expected": [
+   [
+    "guide_etudiant_2024-2025.pdf",
+    2
+   ]
+  ],
+  "year": "2024-2025"
+ },
+ {
+  "q": "Quel temps fera-t-il demain à Tunis ?",
+  "out_of_scope": true
+ },
+ {
+  "q": "Quel est le menu de la cantine aujourd'hui ?",
+  "out_of_scope": true
+ },
+ {
+  "q": "Quelle est la capitale de l'Australie ?",
+  "out_of_scope": true
+ },
+ {
+  "q": "Qui a gagné la Coupe du monde de football en 2018 ?",
+  "out_of_scope": true
+ },
+ {
+  "q": "Écris-moi un poème sur la mer.",
+  "out_of_scope": true
+ },
+ {
+  "q": "Quels sont les frais d'inscription ?",
+  "out_of_scope": true,
+  "known_limit": true
+ },
+ {
+  "q": "Qui est le président de l'université ?",
+  "out_of_scope": true
+ },
+ {
+  "q": "Comment cuisiner une omelette ?",
+  "out_of_scope": true
+ }
+]

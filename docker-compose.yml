@@ -1,0 +1,12 @@
+# Ollama tourne sur la machine hote (ou decommentez le service ollama ci-dessous).
+services:
+  assistant:
+    build: .
+    ports: ["8501:8501"]
+    environment:
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      # Nom public du serveur (CORS/WebSocket de Streamlit ; evite aussi une requete sortante au demarrage)
+      STREAMLIT_BROWSER_SERVER_ADDRESS: ${SERVER_ADDRESS:-localhost}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["./data:/app/data", "./db:/app/db", "./logs:/app/logs"]

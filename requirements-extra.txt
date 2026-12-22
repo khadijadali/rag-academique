@@ -1,0 +1,3 @@
+# Optionnel : embeddings via sentence-transformers (RAG_EMBED_BACKEND=st) et reranker (RAG_RERANK=1).
+# Installe PyTorch (plusieurs Go).
+sentence-transformers>=3.0

@@ -1,0 +1,16 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+fileWatcherType = "none"
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#2F5DA8"
+backgroundColor = "#F6F8FC"
+secondaryBackgroundColor = "#E9EEF8"
+textColor = "#1B2A41"
+font = "sans serif"

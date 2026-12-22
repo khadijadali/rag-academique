@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8
+reportlab>=4.0   # generation des PDF d'exemple (make_sample_data.py)
