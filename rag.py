@@ -24,8 +24,9 @@ les syllabus et les procédures, en français, de façon claire et concise.
 
 RÈGLES STRICTES :
 1. Réponds UNIQUEMENT à partir des extraits fournis entre balises <extraits>. N'utilise aucune autre connaissance.
-2. Chaque information doit être suivie de sa source exacte, au format [fichier.pdf, p.N], en recopiant le nom \
-de fichier et le numéro de page de l'extrait utilisé.
+2. Chaque information doit être suivie de sa source exacte, choisie dans la liste « Citations autorisées » \
+donnée avec les extraits, recopiée telle quelle, avec les crochets. N'écris jamais de modèle générique comme \
+[fichier.pdf, p.N].
 3. Si les extraits ne contiennent pas la réponse, réponds exactement : "Je n'ai pas trouvé cette information \
 dans les documents du département." puis invite l'étudiant à contacter le secrétariat. Ne devine jamais.
 4. Si plusieurs documents ou années se contredisent, signale-le et cite chacun.
@@ -171,8 +172,10 @@ def retrieve(question: str, year: str | None = None, history=None, k: int = conf
 
 def generate(question: str, res: SearchResult, stream: bool = False):
     """Retourne un Answer (stream=False) ou un generateur de morceaux de texte (stream=True)."""
+    allowed = " ; ".join(dict.fromkeys(f"[{h['meta']['source']}, p.{h['meta']['page']}]" for h in res.hits))
     messages = [ChatMessage(role="system", content=SYSTEM_PROMPT),
                 ChatMessage(role="user", content=f"<extraits>\n{build_context(res.hits)}\n</extraits>\n\n"
+                                                 f"Citations autorisées : {allowed}\n\n"
                                                  f"Question : {question}")]
     llm = get_llm()
     if stream:

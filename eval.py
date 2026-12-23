@@ -68,7 +68,7 @@ def llm_eval(items, default_year):
     bad = []
     for it in items:
         a = ask(it["q"], year=it.get("year", default_year))
-        if a.mode != "llm":
+        if a.mode == "extractive":
             return None
         n += 1
         cited = {(f.lower(), int(p)) for f, p in CITE_RE.findall(a.text)}
