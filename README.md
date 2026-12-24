@@ -6,7 +6,7 @@ Projet réalisé lors de mon stage d'été 2026 à Tek-up.
 
 **Statut :** pipeline complet, 41 tests automatisés. Recherche évaluée avec bge-m3 (résultats plus bas). Fidélité des réponses de Llama 3.1 (citations valides) : mesure en cours.
 
-![Capture de l'interface](docs/capture.png)
+
 
 ## Assistant académique local (RAG) — règlement, syllabus et procédures
 
