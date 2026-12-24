@@ -6,7 +6,7 @@ Projet réalisé lors de mon stage d'été 2026 à Tek-up.
 
 **Statut :** pipeline complet, 41 tests automatisés. Recherche évaluée avec bge-m3 (résultats plus bas). Fidélité des réponses de Llama 3.1 (citations valides) : mesure en cours.
 
-
+![Capture de l'interface](1798147090525_image.png)
 
 ## Assistant académique local (RAG) — règlement, syllabus et procédures
 
@@ -70,7 +70,7 @@ streamlit run app.py          # http://localhost:8501
 ```
 
 En ligne de commande : `python rag.py "Combien d'absences sont tolérées ?"` (`--year all` pour toutes les années).
-![Capture de l'interface](1798147090525_image.png)
+
 
 ## Correspondance avec le sujet
 
