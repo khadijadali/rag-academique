@@ -70,6 +70,7 @@ streamlit run app.py          # http://localhost:8501
 ```
 
 En ligne de commande : `python rag.py "Combien d'absences sont tolérées ?"` (`--year all` pour toutes les années).
+![Capture de l'interface](1798147090525_image.png)
 
 ## Correspondance avec le sujet
 
